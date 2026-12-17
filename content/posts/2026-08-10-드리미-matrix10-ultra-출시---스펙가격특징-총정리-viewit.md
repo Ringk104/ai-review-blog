@@ -130,7 +130,7 @@ H12 헤파 필터는 0.3μm 이상 입자를 99.5% 이상 차단하는 등급입
 > 가격은 변동될 수 있으니 쿠팡에서 최신 가격을 확인해주세요.
 
 ### 드리미 Matrix10
-👉 [쿠팡에서 최저가 확인하기](https://link.coupang.com/a/gzPcbLARyK)
+👉 [쿠팡에서 최저가 확인하기](https://link.coupang.com/a/jym78IBKO4)
 
 ### 드리미 L20 Ultra 로봇청소기
 가격대: **프리미엄**
