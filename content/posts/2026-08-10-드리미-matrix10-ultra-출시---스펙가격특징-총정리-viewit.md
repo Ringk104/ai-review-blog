@@ -135,7 +135,7 @@ H12 헤파 필터는 0.3μm 이상 입자를 99.5% 이상 차단하는 등급입
 ### 드리미 L20 Ultra 로봇청소기
 가격대: **프리미엄**
 
-👉 [쿠팡에서 최저가 확인하기](https://link.coupang.com/a/epB8YQ)
+👉 [쿠팡에서 최저가 확인하기](https://link.coupang.com/a/jywVTbSbe0)
 
 ### 드리미 L10s Ultra Gen2
 가격대: **프리미엄**
