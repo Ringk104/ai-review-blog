@@ -54,7 +54,7 @@ cover:
 
 흡입력만큼 높은 평가를 받은 건 **물걸레 성능**(항목별 점수 9점)이에요. 진동 방식으로 얼룩을 문질러 닦아내는 방식이라 바닥이 한결 깨끗해진다는 의견이 많았어요.
 
-👉 [로보락 S9 MaxV Ultra 최저가 확인하기](https://link.coupang.com/a/e7bF6yAwXA)
+👉 [로보락 S9 MaxV Ultra 최저가 확인하기](https://link.coupang.com/a/jymECucDfM)
 
 ## ⚙️ 완벽한 자동화 시스템의 양면
 
