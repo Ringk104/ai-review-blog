@@ -10,14 +10,15 @@
 {{- range $ids }}
   {{- $p := index $db.items . -}}
   {{- if not $p }}{{ errorf "product: data/products.yaml 에 %q 가 없다 (%s)" . $.Position }}{{ end -}}
+  {{- $ck := $p.checked | default $db.checked -}}
   {{- $label := dict "rocket" "로켓배송 판매 중" "market" "판매자 배송" "gone" "판매 종료 추정" "unknown" "확인 전" -}}
   <section class="vi-prod s-{{ $p.status }}">
     <span class="st">{{ index $label $p.status }}</span>
     <b class="nm">{{ $p.name }}</b>
     {{- if and $p.price (ne $p.status "gone") }}
-    <div class="pr"><b>{{ lang.FormatNumber 0 $p.price }}원</b><small>쿠팡 {{ (time.AsTime $db.checked).Format "1/2" }} 확인{{ with $p.reviews }} · 상품평 {{ lang.FormatNumber 0 . }}개{{ end }}</small></div>
+    <div class="pr"><b>{{ lang.FormatNumber 0 $p.price }}원</b><small>쿠팡 {{ (time.AsTime $ck).Format "1/2" }} 확인{{ with $p.basis }} · {{ . }}{{ end }}{{ with $p.reviews }} · 상품평 {{ lang.FormatNumber 0 . }}개{{ end }}</small></div>
     {{- else if eq $p.status "gone" }}
-    <div class="pr gone">쿠팡에서 이 모델 본체가 보이지 않습니다 ({{ (time.AsTime $db.checked).Format "1/2" }} 확인)</div>
+    <div class="pr gone">쿠팡에서 이 모델 본체가 보이지 않습니다 ({{ (time.AsTime $ck).Format "1/2" }} 확인)</div>
     {{- else }}
     <div class="pr"><small>가격은 쿠팡에서 확인하세요</small></div>
     {{- end }}
